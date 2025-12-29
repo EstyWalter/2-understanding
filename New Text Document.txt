@@ -1,0 +1,85 @@
+Microsoft Windows [Version 10.0.26200.7462]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\estyw>cd "source\repos\ewalter\How to - Git"
+
+C:\Users\estyw\source\repos\ewalter\How to - Git>mkdir 2-understanding git
+
+C:\Users\estyw\source\repos\ewalter\How to - Git>cd 2-understanding git
+The system cannot find the path specified.
+
+C:\Users\estyw\source\repos\ewalter\How to - Git>cd 2-understanding
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git init
+Initialized empty Git repository in C:/Users/estyw/source/repos/ewalter/How to - Git/2-understanding/.git/
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>echo water kechup cantelope > ingredients
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>echo ice cubes, fruit salad > recipes
+
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>echo breakfast, lunch, supper > meals
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git commit -am "recipe files with anitial data"
+On branch main
+
+Initial commit
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        ingredients
+        meals
+        recipes
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git add .
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git commit -m "recipe files with anitial data"
+[main (root-commit) 4355fc4] recipe files with anitial data
+ 3 files changed, 3 insertions(+)
+ create mode 100644 ingredients
+ create mode 100644 meals
+ create mode 100644 recipes
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git status
+On branch main
+nothing to commit, working tree clean
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git push
+fatal: No configured push destination.
+Either specify the URL from the command-line or configure a remote repository using
+
+    git remote add <name> <url>
+
+and then push using the remote name
+
+    git push <name>
+
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git remote add origin https://github.com/EstyWalter/2-understanding.git
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git branch -M main
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git push -u origin main
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (5/5), 385 bytes | 385.00 KiB/s, done.
+Total 5 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/EstyWalter/2-understanding.git
+ * [new branch]      main -> main
+branch 'main' set up to track 'origin/main'.
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git status
+On branch main
+Your branch is up to date with 'origin/main'.
+
+nothing to commit, working tree clean
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>echo ggggggg > recipes
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>git restore recipes
+
+C:\Users\estyw\source\repos\ewalter\How to - Git\2-understanding>
